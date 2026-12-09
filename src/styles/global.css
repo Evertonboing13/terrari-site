@@ -23,7 +23,7 @@
   --raio: 2px;
   --max: 1280px;
   --gutter: 32px;
-  --titulo: 'Space Grotesk', system-ui, sans-serif;
+  --titulo: Jost, system-ui, sans-serif;
   --corpo: Inter, system-ui, sans-serif;
 }
 
@@ -33,7 +33,7 @@ body { margin: 0; font-family: var(--corpo); color: var(--ink); background: var(
 img { display: block; max-width: 100%; }
 a { color: var(--verde); }
 a:hover { color: var(--ink); }
-h1, h2, h3 { font-family: var(--titulo); margin: 0; letter-spacing: -0.02em; font-weight: 600; }
+h1, h2, h3 { font-family: var(--titulo); margin: 0; letter-spacing: -0.01em; font-weight: 500; }
 p { margin: 0; }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; box-shadow: 0 0 0 5px #fff; }
 .sr-only:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
