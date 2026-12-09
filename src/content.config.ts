@@ -9,6 +9,8 @@ const empreendimentos = defineCollection({
     z.object({
       nome: z.string(),
       ordem: z.number(),
+      /** Aparece na seção de destaque da home (use em um só). */
+      destaque: z.boolean().default(false),
       fase: z.enum(['lancamento', 'em-obras', 'entregue']).nullable(),
       local: z.object({
         bairro: z.string().nullable(),

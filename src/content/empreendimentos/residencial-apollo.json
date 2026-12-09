@@ -3,15 +3,15 @@
   "ordem": 5,
   "fase": "entregue",
   "local": {
-    "bairro": null,
+    "bairro": "Vila Nova",
     "cidade": "Joinville",
     "uf": "SC",
     "endereco": null,
     "referencias": []
   },
   "ficha": {
-    "area": null,
-    "tipologia": null,
+    "area": "62 m²",
+    "tipologia": "2 dormitórios",
     "unidades": null,
     "entrega": "Nov/2025",
     "registro": null

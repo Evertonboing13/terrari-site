@@ -18,29 +18,16 @@ export const SITE = {
 export const TABELA_PRO_URL: string | null = null;
 
 export const CONTATO = {
-  whatsapp: null as string | null, // só dígitos com DDI, ex.: '5547999999999'
-  telefone: null as string | null,
-  email: null as string | null,
-  endereco: null as string | null,
-  cnpj: null as string | null,
-  instagram: null as string | null,
-  facebook: null as string | null,
-  youtube: null as string | null,
+  whatsapp: '5547999640020' as string | null, // só dígitos com DDI
+  telefone: '(47) 99964-0020' as string | null,
+  email: 'terrariempreendimentos@gmail.com' as string | null,
+  cnpj: '50.017.051/0001-02' as string | null,
+  instagram: 'https://www.instagram.com/terrariempeendimentos/' as string | null,
 };
 
 export const NUMEROS = {
-  anoFundacao: null as string | null,
-  m2Construidos: null as string | null,
-  cidadeM2: 'Joinville' as string | null,
-  unidadesEntregues: null as string | null,
+  anoFundacao: '2023' as string | null,
 };
-
-/**
- * Destino do formulário de interesse. Se houver endpoint (Formspree, RD Station,
- * webhook do CRM etc.), os dados são enviados por POST em JSON. Sem endpoint,
- * o formulário abre o WhatsApp com a mensagem preenchida.
- */
-export const FORM_ENDPOINT: string | null = null;
 
 export const FASES = {
   lancamento: 'Lançamento',

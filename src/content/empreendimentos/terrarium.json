@@ -1,17 +1,17 @@
 {
   "nome": "Terrarium",
-  "ordem": 2,
+  "ordem": 1,
   "fase": "lancamento",
   "local": {
-    "bairro": null,
+    "bairro": "Anita Garibaldi",
     "cidade": "Joinville",
     "uf": "SC",
     "endereco": null,
     "referencias": []
   },
   "ficha": {
-    "area": null,
-    "tipologia": null,
+    "area": "22,35 a 28,51 m²",
+    "tipologia": "Studio e 1 dormitório",
     "unidades": null,
     "entrega": "Nov/2029",
     "registro": null
@@ -24,5 +24,6 @@
   },
   "galeria": [],
   "mapa": null,
-  "obra": null
+  "obra": null,
+  "destaque": true
 }

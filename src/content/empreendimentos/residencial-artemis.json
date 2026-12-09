@@ -3,14 +3,14 @@
   "ordem": 3,
   "fase": "em-obras",
   "local": {
-    "bairro": null,
+    "bairro": "Boa Vista",
     "cidade": "Joinville",
     "uf": "SC",
     "endereco": null,
     "referencias": []
   },
   "ficha": {
-    "area": null,
+    "area": "61,83 a 72,35 m²",
     "tipologia": "2 dormitórios",
     "unidades": "4 sobrados",
     "entrega": "Dez/2027",

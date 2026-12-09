@@ -5,11 +5,20 @@ import CardEmpreendimento from '../components/CardEmpreendimento.astro';
 import FaixaCorretor from '../components/FaixaCorretor.astro';
 import Pend from '../components/Pend.astro';
 import { listarEmpreendimentos, faseLabel, localTexto, urlEmp } from '../lib/empreendimentos';
+import FormTabelaPro from '../components/FormTabelaPro.astro';
 import { NUMEROS, CONTATO, whatsappLink, u } from '../config';
 import living from '../assets/empreendimentos/terrari-one/living.jpg';
+import socio1 from '../assets/equipe/socio-1.jpg';
+import socio2 from '../assets/equipe/socio-2.jpg';
+const equipe = [
+  { src: socio1, alt: 'Sócio da Terrari Empreendimentos de blazer preto e camiseta cinza' },
+  { src: socio2, alt: 'Sócio da Terrari Empreendimentos de blazer azul-marinho e camiseta preta' },
+];
 
 const emps = await listarEmpreendimentos();
 const total = String(emps.length).padStart(2, '0');
+const dest = emps.find((e) => e.data.destaque);
+const destLocal = dest ? localTexto(dest) : null;
 const pilares = [
   ['Espaços bem planejados', 'Plantas modernas e funcionais, pensadas para o dia a dia de quem mora.'],
   ['Qualidade em cada etapa', 'Compromisso com a excelência do projeto à entrega das chaves.'],
@@ -61,10 +70,33 @@ const pilares = [
     <div class="wrap numeros">
       <div><p class="num">Desde <Pend valor={NUMEROS.anoFundacao} label="ANO" /></p><p class="num-l">de atuação no mercado imobiliário</p></div>
       <div><p class="num">{emps.length}</p><p class="num-l">empreendimentos no portfólio</p></div>
-      <div><p class="num"><Pend valor={NUMEROS.m2Construidos} label="XX.XXX" /> m²</p><p class="num-l">construídos em <Pend valor={NUMEROS.cidadeM2} label="CIDADE" /></p></div>
-      <div><p class="num"><Pend valor={NUMEROS.unidadesEntregues} label="XXX" /></p><p class="num-l">unidades entregues</p></div>
     </div>
   </section>
+
+  {dest && destLocal && (
+    <section class="destaque-sec">
+      <div class="wrap sec destaque">
+        <a href={urlEmp(dest)} class="destaque-img" tabindex="-1" aria-hidden="true">
+          <Image src={dest.data.capa.src} alt="" widths={[640, 960, 1280]} sizes="(max-width: 1000px) 100vw, 640px" class="img-cover" />
+          <span class="destaque-selo">{faseLabel(dest) ?? 'Destaque'}</span>
+        </a>
+        <div class="destaque-txt">
+          <p class="rotulo">Próximo lançamento</p>
+          <h2 class="h-sec">{dest.data.nome}</h2>
+          <p class="lead"><Pend valor={destLocal.bairro} label="BAIRRO" /> · <Pend valor={destLocal.cidade} label="CIDADE/UF" /></p>
+          <dl class="destaque-ficha">
+            <div><dt>Área privativa</dt><dd><Pend valor={dest.data.ficha.area} label="XX a XX m²" /></dd></div>
+            <div><dt>Tipologia</dt><dd><Pend valor={dest.data.ficha.tipologia} label="X dorm." /></dd></div>
+            <div><dt>Previsão de entrega</dt><dd><Pend valor={dest.data.ficha.entrega} label="MÊS/ANO" /></dd></div>
+          </dl>
+          <div class="btns">
+            <a href={urlEmp(dest)} class="btn btn-tinta">Conheça o {dest.data.nome}</a>
+            <a href={whatsappLink(`Olá! Quero saber mais sobre o lançamento ${dest.data.nome}.`)} target={CONTATO.whatsapp ? '_blank' : undefined} rel="noopener" class="btn btn-ghost-escuro">Quero saber mais</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
 
   <section id="empreendimentos" class="wrap sec">
     <div class="sec-topo">
@@ -104,7 +136,11 @@ const pilares = [
       <p class="txt-grande">Desenvolvemos empreendimentos imobiliários modernos, funcionais e de qualidade, oferecendo soluções inteligentes para morar e investir, com compromisso, transparência e valorização do patrimônio de nossos clientes.</p>
       <a href={u('/a-terrari')} class="link-seta">Missão, visão e valores →</a>
     </div>
-    <div class="ph foto-inst">[FOTO DA EQUIPE OU DA SEDE DA TERRARI]</div>
+    <div class="equipe">
+      {equipe.map((p) => (
+        <Image src={p.src} alt={p.alt} widths={[320, 480, 640]} sizes="(max-width: 640px) 50vw, 300px" class="equipe-foto" />
+      ))}
+    </div>
   </section>
 
   <FaixaCorretor />
@@ -112,7 +148,8 @@ const pilares = [
   <section id="contato" class="bg-branco">
     <div class="wrap sec contato">
       <h2>Vamos encontrar o Terrari certo para você?</h2>
-      <p class="lead">Fale com nosso time e receba as informações do empreendimento que combina com o seu momento.</p>
+      <div class="contato-form"><FormTabelaPro /></div>
+      <p class="muted">Prefere conversar agora?</p>
       <a href={whatsappLink('Olá! Gostaria de saber mais sobre os empreendimentos Terrari.')} target={CONTATO.whatsapp ? '_blank' : undefined} rel="noopener" class="btn btn-tinta btn-lg">Falar pelo WhatsApp</a>
       {!CONTATO.whatsapp && <p class="muted"><span class="pend">[NÚMERO DO WHATSAPP PENDENTE]</span></p>}
     </div>
@@ -177,6 +214,18 @@ const pilares = [
   .num { font-family: var(--titulo); font-size: 40px; font-weight: 600; }
   .num-l { font-size: 14px; color: var(--texto-2); margin-top: 6px; }
 
+  .destaque-sec { background: var(--superficie); border-bottom: 1px solid var(--linha); }
+  .destaque { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+  .destaque-img { position: relative; flex: 1.2 1 480px; min-width: 0; height: 560px; overflow: hidden; background: var(--placeholder); }
+  .destaque-img :global(img) { transition: transform 0.5s ease; }
+  .destaque-img:hover :global(img) { transform: scale(1.03); }
+  .destaque-selo { position: absolute; top: 20px; left: 20px; background: var(--tinta); color: #fff; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 8px 14px; border-radius: var(--raio); }
+  .destaque-txt { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+  .destaque-txt .h-sec { font-size: clamp(40px, 5vw, 60px); }
+  .destaque-ficha { display: flex; flex-wrap: wrap; gap: 20px 40px; border-top: 1px solid var(--linha); padding: 24px 0 8px; margin: 0; }
+  .destaque-ficha dt { font-size: 14px; color: var(--texto-2); }
+  .destaque-ficha dd { margin: 4px 0 0; font-family: var(--titulo); font-size: 22px; font-weight: 600; color: var(--ink); }
+
   .sec-topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px; }
   .gap12 { gap: 12px; max-width: 620px; }
   .grade { display: flex; flex-wrap: wrap; gap: 24px; }
@@ -192,17 +241,20 @@ const pilares = [
   .pilar h3 { font-size: 22px; }
   .pilar p { font-size: 16px; line-height: 1.6; color: var(--texto-2); margin-top: 8px; }
   .txt-grande { font-size: 18px; line-height: 1.65; color: var(--texto); }
-  .foto-inst { flex: 1 1 460px; min-height: 420px; }
+  .equipe { flex: 1 1 460px; min-width: 0; display: flex; gap: 16px; align-items: center; }
+  .equipe :global(.equipe-foto) { flex: 1 1 0; min-width: 0; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
 
   .contato { display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
   .contato h2 { font-size: 48px; line-height: 1.08; max-width: 760px; }
-  .contato .lead { max-width: 560px; }
+  .contato-form { width: 100%; }
 
   @media (max-width: 640px) {
     .hero { padding-top: 48px; padding-bottom: 56px; gap: 40px; }
     .hero-img { height: 340px; }
+    .destaque { gap: 32px; }
+    .destaque-img { height: 320px; }
     .duas-img { min-height: 320px; }
-    .foto-inst { min-height: 280px; }
+    .equipe { gap: 12px; }
     .contato h2 { font-size: 34px; }
     .num { font-size: 32px; }
   }

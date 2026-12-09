@@ -1,0 +1,6 @@
+---
+// Formulário de captação de clientes do Tabela Pro (iframe). A altura se ajusta
+// sozinha pela mensagem postMessage enviada pelo formulário.
+---
+<iframe id="tabelapro-form" src="https://tabelapro.com.br/f/captacao-de-clientes?embed=1" title="Formulário de interesse" width="100%" height="360" style="border:0;display:block;width:100%;max-width:480px;margin:0 auto;background:transparent" scrolling="no" loading="lazy"></iframe>
+<script is:inline>window.addEventListener('message',function(e){if(e.data&&e.data.tabelaproFormHeight){var f=document.getElementById('tabelapro-form');if(f)f.style.height=e.data.tabelaproFormHeight+'px';}});</script>

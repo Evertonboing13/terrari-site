@@ -31,7 +31,7 @@ const org = {
   url: SITE.url,
   ...(CONTATO.email && { email: CONTATO.email }),
   ...(CONTATO.telefone && { telephone: CONTATO.telefone }),
-  sameAs: [CONTATO.instagram, CONTATO.facebook, CONTATO.youtube].filter(Boolean),
+  sameAs: [CONTATO.instagram].filter(Boolean),
 };
 ---
 <!doctype html>

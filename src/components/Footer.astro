@@ -1,11 +1,8 @@
 ---
 import { CONTATO, TABELA_PRO_URL, whatsappLink, u } from '../config';
 import Pend from './Pend.astro';
-const redes = [
-  { label: 'Instagram', url: CONTATO.instagram },
-  { label: 'Facebook', url: CONTATO.facebook },
-  { label: 'YouTube', url: CONTATO.youtube },
-];
+const instagramUser = CONTATO.instagram?.replace(/\/$/, '').split('/').pop();
+const redes = [{ label: instagramUser ? `@${instagramUser}` : 'Instagram', pend: 'INSTAGRAM', url: CONTATO.instagram }];
 ---
 <footer class="ftr">
   <div class="wrap ftr-in">
@@ -24,12 +21,11 @@ const redes = [
         <p class="ftr-tit">Contato</p>
         <p>{CONTATO.whatsapp ? <a href={whatsappLink()} target="_blank" rel="noopener">{CONTATO.telefone ?? 'WhatsApp'}</a> : <Pend label="TELEFONE / WHATSAPP" />}</p>
         <p>{CONTATO.email ? <a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a> : <Pend label="E-MAIL COMERCIAL" />}</p>
-        <p><Pend valor={CONTATO.endereco} label="ENDEREÇO DA SEDE" /></p>
       </div>
       <div class="ftr-col">
         <p class="ftr-tit">Redes</p>
         {redes.map((r) => (
-          <p>{r.url ? <a href={r.url} target="_blank" rel="noopener">{r.label}</a> : <Pend label={r.label.toUpperCase()} />}</p>
+          <p>{r.url ? <a href={r.url} target="_blank" rel="noopener">{r.label}</a> : <Pend label={r.pend} />}</p>
         ))}
       </div>
     </div>

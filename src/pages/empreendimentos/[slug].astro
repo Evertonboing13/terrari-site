@@ -2,7 +2,7 @@
 import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Pend from '../../components/Pend.astro';
-import FormInteresse from '../../components/FormInteresse.astro';
+import FormTabelaPro from '../../components/FormTabelaPro.astro';
 import Andamento from '../../components/Andamento.astro';
 import CardEmpreendimento from '../../components/CardEmpreendimento.astro';
 import { listarEmpreendimentos, faseLabel, localTexto, rotuloEntrega, type Emp } from '../../lib/empreendimentos';
@@ -207,7 +207,7 @@ const jsonLd = {
       <p class="lead">Deixe seu contato e nosso time retorna com valores, disponibilidade e condições.</p>
       <p class="corretor">É corretor? <a href={TABELA_PRO_URL ?? '#corretores'} target={TABELA_PRO_URL ? '_blank' : undefined} rel="noopener">Acesse o Tabela Pro ↗</a></p>
     </div>
-    <FormInteresse empreendimento={d.nome} />
+    <div class="duas-col"><FormTabelaPro /></div>
   </section>
 
   <section class="bg-branco">

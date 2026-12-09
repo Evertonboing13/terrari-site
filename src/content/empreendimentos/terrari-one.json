@@ -1,6 +1,6 @@
 {
   "nome": "Terrari One",
-  "ordem": 1,
+  "ordem": 2,
   "fase": "lancamento",
   "local": {
     "bairro": "Bom Retiro",
@@ -18,7 +18,7 @@
   },
   "ficha": {
     "area": "30 m²",
-    "tipologia": "Studio",
+    "tipologia": "1 dormitório",
     "unidades": "18 unidades",
     "entrega": "Nov/2030",
     "registro": null

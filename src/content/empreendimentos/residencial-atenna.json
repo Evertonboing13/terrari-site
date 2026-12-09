@@ -3,15 +3,15 @@
   "ordem": 6,
   "fase": "entregue",
   "local": {
-    "bairro": null,
+    "bairro": "Nova Brasília",
     "cidade": "Joinville",
     "uf": "SC",
     "endereco": null,
     "referencias": []
   },
   "ficha": {
-    "area": null,
-    "tipologia": null,
+    "area": "72 m²",
+    "tipologia": "1 dormitório e 1 suíte",
     "unidades": null,
     "entrega": "Nov/2024",
     "registro": null

@@ -31,8 +31,11 @@ Domínio próprio: em `astro.config.mjs` troque `site` pelo domínio e remova `b
 
 | O quê | Arquivo |
 |---|---|
-| Link do Tabela Pro, WhatsApp, e-mail, endereço, CNPJ, redes, números da empresa, destino do formulário | `src/config.ts` |
+| Link do Tabela Pro, WhatsApp, e-mail, CNPJ, Instagram, ano de fundação | `src/config.ts` |
 | Dados de cada empreendimento (fase, local, ficha, textos, galeria, áreas comuns, plantas, vídeo, book, mapa) | `src/content/empreendimentos/<slug>.json` |
+| Empreendimento em destaque na home | `"destaque": true` no JSON do empreendimento |
+| Formulário de captação (Tabela Pro) | `src/components/FormTabelaPro.astro` |
+| Fotos da equipe | `src/assets/equipe/` |
 | Imagens dos empreendimentos | `src/assets/empreendimentos/<slug>/` (o build gera WebP responsivo) |
 | Books em PDF | `public/books/` |
 | Domínio | `astro.config.mjs` (`site`) e `src/config.ts` (`SITE.url`) |
