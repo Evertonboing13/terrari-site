@@ -25,7 +25,7 @@ Depois de editar, faça commit/push do código na `main` e rode `npm run deploy`
 
 Para publicar automaticamente a cada push (GitHub Actions), o workflow está pronto em `../_bkp/deploy.yml`: rode `gh auth refresh -h github.com -s workflow`, copie o arquivo para `.github/workflows/deploy.yml`, faça push e em Settings > Pages troque a fonte para "GitHub Actions".
 
-Domínio próprio: em `astro.config.mjs` troque `site` pelo domínio e remova `base`; atualize `SITE.url` em `src/config.ts` e `public/robots.txt`; crie `public/CNAME` com o domínio e aponte o DNS para o GitHub Pages.
+Domínio próprio (https://www.terrariempreendimentos.com.br): publicado pelo Cloudflare Pages, conectado a este repositório (build `npm run build`, saída `dist`), que publica a cada push na `main`. O Cloudflare define `CF_PAGES=1` no build e o `astro.config.mjs` usa isso para trocar `site`/`base`; fora dele o build continua gerando a versão do GitHub Pages. `SITE.url` e o `robots.txt` derivam dessa configuração.
 
 ## Onde editar
 
@@ -38,7 +38,7 @@ Domínio próprio: em `astro.config.mjs` troque `site` pelo domínio e remova `b
 | Fotos da equipe | `src/assets/equipe/` |
 | Imagens dos empreendimentos | `src/assets/empreendimentos/<slug>/` (o build gera WebP responsivo) |
 | Books em PDF | `public/books/` |
-| Domínio | `astro.config.mjs` (`site`) e `src/config.ts` (`SITE.url`) |
+| Domínio | `astro.config.mjs` (`site` e `base`) |
 
 - Campo `null` = dado pendente. Aparece no site como marcador tracejado `[ASSIM]`.
 - `fase`: `"lancamento"`, `"em-obras"` ou `"entregue"`. Alimenta o selo, o filtro e a contagem na listagem. Em entregues, o registro de incorporação deixa de aparecer.

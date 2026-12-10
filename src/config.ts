@@ -9,7 +9,7 @@ export const u = (caminho: string) => {
 
 export const SITE = {
   nome: 'Terrari Empreendimentos',
-  url: 'https://evertonboing13.github.io/terrari-site', // trocar pelo domínio definitivo quando houver
+  url: new URL(import.meta.env.BASE_URL, import.meta.env.SITE).href.replace(/\/$/, ''), // vem de astro.config.mjs
   descricao:
     'Empreendimentos modernos, espaços bem planejados e oportunidades para viver e investir.',
 };
