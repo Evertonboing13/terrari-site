@@ -1,0 +1,30 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+// Capa que preenche o container. Fotos verticais não são cortadas: aparecem inteiras
+// (contain) sobre um fundo desfocado da própria foto. O container precisa estar posicionado.
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  widths: number[];
+  sizes: string;
+  loading?: 'eager' | 'lazy';
+  fetchpriority?: 'high';
+}
+const { src, alt, widths, sizes, loading = 'lazy', fetchpriority } = Astro.props;
+const vertical = src.height > src.width;
+---
+{vertical ? (
+  <>
+    <Image src={src} alt="" widths={[480]} sizes="480px" class="capa-fundo" aria-hidden="true" loading={loading} />
+    <Image src={src} alt={alt} widths={widths} sizes={sizes} class="capa-inteira" loading={loading} fetchpriority={fetchpriority} />
+  </>
+) : (
+  <Image src={src} alt={alt} widths={widths} sizes={sizes} class="img-cover" loading={loading} fetchpriority={fetchpriority} />
+)}
+
+<style>
+  .capa-fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(28px) brightness(0.75); transform: scale(1.15); }
+  .capa-inteira { position: relative; width: 100%; height: 100%; object-fit: contain; }
+</style>

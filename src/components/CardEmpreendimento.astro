@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import Capa from './Capa.astro';
 import Pend from './Pend.astro';
 import Andamento from './Andamento.astro';
 import { faseLabel, localTexto, urlEmp, rotuloEntrega, type Emp } from '../lib/empreendimentos';
@@ -20,13 +20,11 @@ const emObras = d.fase === 'em-obras' && d.obra != null;
 ---
 <a href={urlEmp(emp)} class:list={['card', variante]} data-fase={d.fase ?? 'pendente'}>
   <div class="card-img">
-    <Image
+    <Capa
       src={d.capa.src}
       alt={d.capa.alt}
       widths={completo ? [640, 960, 1280] : [480, 720, 960]}
       sizes={completo ? '(max-width: 1100px) 100vw, 620px' : '(max-width: 760px) 100vw, (max-width: 1150px) 50vw, 400px'}
-      class="img-cover"
-      loading="lazy"
     />
     <span class="selo"><Pend valor={fase} label="STATUS" /></span>
   </div>

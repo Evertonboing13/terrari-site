@@ -1,5 +1,6 @@
 ---
 import { Image, getImage } from 'astro:assets';
+import Capa from '../../components/Capa.astro';
 import Base from '../../layouts/Base.astro';
 import Pend from '../../components/Pend.astro';
 import FormTabelaPro from '../../components/FormTabelaPro.astro';
@@ -68,7 +69,7 @@ const jsonLd = {
         </div>
       </div>
       <div class="cab-img">
-        <Image src={d.capa.src} alt={d.capa.alt} widths={[800, 1280, 1920, 2400]} sizes="(max-width: 1280px) 100vw, 1216px" class="img-cover" loading="eager" fetchpriority="high" />
+        <Capa src={d.capa.src} alt={d.capa.alt} widths={[800, 1280, 1920, 2400]} sizes="(max-width: 1280px) 100vw, 1216px" loading="eager" fetchpriority="high" />
       </div>
     </div>
   </section>
@@ -298,7 +299,7 @@ const jsonLd = {
   .cab h1 { font-size: clamp(48px, 7vw, 88px); line-height: 1; }
   .cab-local { font-size: 19px; color: var(--texto-claro); }
   .btns { display: flex; flex-wrap: wrap; gap: 12px; }
-  .cab-img { height: 620px; background: var(--tinta-media); }
+  .cab-img { position: relative; height: 620px; overflow: hidden; background: var(--tinta-media); }
 
   .ficha-sec { border-bottom: 1px solid var(--linha); }
   .ficha { padding-top: 36px; padding-bottom: 36px; display: flex; flex-wrap: wrap; gap: 28px; }
