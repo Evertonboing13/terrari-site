@@ -6,7 +6,7 @@
     "bairro": "Vila Nova",
     "cidade": "Joinville",
     "uf": "SC",
-    "endereco": null,
+    "endereco": "Rua Nossa Senhora do Carmo, 106 - Vila Nova, Joinville - SC",
     "referencias": []
   },
   "ficha": {
@@ -16,8 +16,12 @@
     "entrega": "Dez/2026",
     "registro": null
   },
-  "conceito": null,
-  "apresentacao": [],
+  "conceito": "Arquitetura contemporânea e conforto para viver novas conquistas.",
+  "apresentacao": [
+    "O Residencial Argos traduz a essência de morar bem, unindo arquitetura contemporânea, funcionalidade e conforto em um empreendimento exclusivo de apenas quatro sobrados.",
+    "Com 62 m² de área privativa e dois dormitórios, as residências apresentam ambientes bem distribuídos, valorizando o aproveitamento dos espaços e a praticidade no dia a dia.",
+    "Projetado para quem busca conquistar seu próprio lar, o Residencial Argos reflete o compromisso da Terrari Empreendimentos com a qualidade construtiva, o cuidado com os detalhes e a valorização do patrimônio de seus clientes."
+  ],
   "capa": {
     "src": "../../assets/empreendimentos/residencial-argos/fachada.jpg",
     "alt": "Fachada do Residencial Argos, sobrados geminados com muro e portões frontais"
@@ -68,6 +72,6 @@
       "alt": "Planta do sobrado: térreo com sala, cozinha e lavabo; pavimento superior com dois dormitórios e banheiro"
     }
   ],
-  "mapa": null,
+  "mapa": "Rua Nossa Senhora do Carmo, 106, Vila Nova, Joinville - SC",
   "obra": 90
 }

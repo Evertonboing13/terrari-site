@@ -7,14 +7,9 @@ import FaixaCorretor from '../components/FaixaCorretor.astro';
 import Pend from '../components/Pend.astro';
 import { listarEmpreendimentos, faseLabel, localTexto, urlEmp } from '../lib/empreendimentos';
 import FormTabelaPro from '../components/FormTabelaPro.astro';
+import Socios from '../components/Socios.astro';
 import { NUMEROS, CONTATO, whatsappLink, u } from '../config';
 import living from '../assets/empreendimentos/terrari-one/living.jpg';
-import socio1 from '../assets/equipe/socio-1.jpg';
-import socio2 from '../assets/equipe/socio-2.jpg';
-const equipe = [
-  { src: socio1, alt: 'Sócio da Terrari Empreendimentos de blazer preto e camiseta cinza' },
-  { src: socio2, alt: 'Sócio da Terrari Empreendimentos de blazer azul-marinho e camiseta preta' },
-];
 
 const emps = await listarEmpreendimentos();
 const total = String(emps.length).padStart(2, '0');
@@ -137,11 +132,7 @@ const pilares = [
       <p class="txt-grande">Desenvolvemos empreendimentos imobiliários modernos, funcionais e de qualidade, oferecendo soluções inteligentes para morar e investir, com compromisso, transparência e valorização do patrimônio de nossos clientes.</p>
       <a href={u('/a-terrari')} class="link-seta">Missão, visão e valores →</a>
     </div>
-    <div class="equipe">
-      {equipe.map((p) => (
-        <Image src={p.src} alt={p.alt} widths={[320, 480, 640]} sizes="(max-width: 640px) 50vw, 300px" class="equipe-foto" />
-      ))}
-    </div>
+    <Socios />
   </section>
 
   <FaixaCorretor />
@@ -243,8 +234,6 @@ const pilares = [
   .pilar h3 { font-size: 22px; }
   .pilar p { font-size: 16px; line-height: 1.6; color: var(--texto-2); margin-top: 8px; }
   .txt-grande { font-size: 18px; line-height: 1.65; color: var(--texto); }
-  .equipe { flex: 1 1 460px; min-width: 0; display: flex; gap: 16px; align-items: center; }
-  .equipe :global(.equipe-foto) { flex: 1 1 0; min-width: 0; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
 
   .contato { display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
   .contato h2 { font-size: 48px; line-height: 1.08; max-width: 760px; }
@@ -255,7 +244,6 @@ const pilares = [
     .hero-img { height: 340px; }
     .destaque { gap: 32px; }
     .duas-img { min-height: 320px; }
-    .equipe { gap: 12px; }
     .contato h2 { font-size: 34px; }
     .num { font-size: 32px; }
   }

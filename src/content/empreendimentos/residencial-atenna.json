@@ -6,18 +6,22 @@
     "bairro": "Nova Brasília",
     "cidade": "Joinville",
     "uf": "SC",
-    "endereco": null,
+    "endereco": "Rua Werner Goll, 98 - Nova Brasília, Joinville - SC",
     "referencias": []
   },
   "ficha": {
     "area": "72 m²",
     "tipologia": "1 dormitório e 1 suíte",
-    "unidades": null,
+    "unidades": "4 sobrados",
     "entrega": "Nov/2024",
     "registro": null
   },
-  "conceito": null,
-  "apresentacao": [],
+  "conceito": "Personalidade em cada detalhe, conforto em cada espaço.",
+  "apresentacao": [
+    "Localizado no bairro Nova Brasília, em Joinville, o Residencial Atenna combina arquitetura contemporânea, personalidade e funcionalidade em um projeto pensado para valorizar a experiência de morar.",
+    "Com 72 m² de área privativa, um dormitório e uma suíte, as residências oferecem ambientes bem distribuídos, proporcionando conforto e privacidade. Sua fachada se destaca pela composição de diferentes texturas e revestimentos, conferindo identidade e elegância ao empreendimento.",
+    "Entregue em novembro de 2024, o Residencial Atenna representa o compromisso da Terrari Empreendimentos em transformar projetos em lares, valorizando a qualidade construtiva e o cuidado com cada detalhe."
+  ],
   "capa": {
     "src": "../../assets/empreendimentos/residencial-atenna/fachada.jpg",
     "alt": "Fachada do Residencial Atenna, sobrados com revestimento em pedra e aço corten"
@@ -44,6 +48,6 @@
       "alt": "Fachada dos fundos com área externa e porta de vidro"
     }
   ],
-  "mapa": null,
+  "mapa": "Rua Werner Goll, 98, Nova Brasília, Joinville - SC",
   "obra": null
 }

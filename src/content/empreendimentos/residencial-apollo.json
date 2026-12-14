@@ -6,18 +6,22 @@
     "bairro": "Vila Nova",
     "cidade": "Joinville",
     "uf": "SC",
-    "endereco": null,
+    "endereco": "Rua Nossa Senhora do Carmo, 46 - Vila Nova, Joinville - SC",
     "referencias": []
   },
   "ficha": {
     "area": "62 m²",
     "tipologia": "2 dormitórios",
-    "unidades": null,
+    "unidades": "4 sobrados",
     "entrega": "Nov/2025",
     "registro": null
   },
-  "conceito": null,
-  "apresentacao": [],
+  "conceito": "Design contemporâneo, conforto e qualidade em cada detalhe.",
+  "apresentacao": [
+    "Localizado no bairro Vila Nova, em Joinville, o Residencial Apollo foi desenvolvido para proporcionar uma experiência de moradia que alia conforto, modernidade e funcionalidade.",
+    "Com apenas quatro sobrados de dois dormitórios, o empreendimento se destaca pela arquitetura de linhas contemporâneas, pela fachada marcante e pelo aproveitamento inteligente dos espaços.",
+    "Entregue em novembro de 2025, o Residencial Apollo representa mais um projeto concretizado pela Terrari Empreendimentos, reafirmando seu compromisso com a qualidade construtiva e a realização do sonho da casa própria."
+  ],
   "capa": {
     "src": "../../assets/empreendimentos/residencial-apollo/fachada.jpg",
     "alt": "Fachada do Residencial Apollo, sobrados com revestimento terracota e portões metálicos"
@@ -40,6 +44,6 @@
       "alt": "Porta de vidro de acesso ao quintal e lavabo"
     }
   ],
-  "mapa": null,
+  "mapa": "Rua Nossa Senhora do Carmo, 46, Vila Nova, Joinville - SC",
   "obra": null
 }

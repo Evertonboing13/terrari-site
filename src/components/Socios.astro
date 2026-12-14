@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets';
+import socio1 from '../assets/equipe/socio-1.jpg';
+import socio2 from '../assets/equipe/socio-2.jpg';
+
+const socios = [
+  { src: socio1, nome: 'Felipe Vendrametto', cargo: 'Sócio · Diretor Executivo' },
+  { src: socio2, nome: 'Otávio de Souza', cargo: 'Sócio · Diretor de Operações' },
+];
+---
+<div class="socios">
+  {socios.map((s) => (
+    <figure class="socio">
+      <Image src={s.src} alt={`${s.nome}, ${s.cargo.replace(' · ', ' e ').toLowerCase()} da Terrari Empreendimentos`} widths={[320, 480, 640]} sizes="(max-width: 640px) 50vw, 300px" class="socio-foto" />
+      <figcaption>
+        <strong>{s.nome}</strong>
+        <span>{s.cargo}</span>
+      </figcaption>
+    </figure>
+  ))}
+</div>
+
+<style>
+  .socios { flex: 1 1 460px; min-width: 0; display: flex; gap: 16px; align-items: flex-start; }
+  .socio { flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+  .socio :global(.socio-foto) { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
+  figcaption { display: flex; flex-direction: column; gap: 4px; }
+  strong { font-family: var(--titulo); font-size: 20px; font-weight: 600; color: var(--ink); }
+  span { font-size: 14px; color: var(--texto-2); }
+  @media (max-width: 640px) {
+    .socios { gap: 12px; }
+    strong { font-size: 17px; }
+    span { font-size: 13px; }
+  }
+</style>

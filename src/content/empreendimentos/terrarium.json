@@ -1,29 +1,33 @@
 {
   "nome": "Terrarium",
   "ordem": 1,
-  "fase": "lancamento",
+  "fase": "em-breve",
   "local": {
     "bairro": "Anita Garibaldi",
     "cidade": "Joinville",
     "uf": "SC",
-    "endereco": null,
+    "endereco": "R. Oscar Schwartz, 143 - Anita Garibaldi, Joinville - SC, 89203-320",
     "referencias": []
   },
   "ficha": {
     "area": "22,35 a 28,51 m²",
     "tipologia": "Studio e 1 dormitório",
-    "unidades": null,
+    "unidades": "28 unidades",
     "entrega": "Nov/2029",
-    "registro": null
+    "registro": "Em processo de registro"
   },
-  "conceito": null,
-  "apresentacao": [],
+  "conceito": "Uma nova perspectiva de morar e investir.",
+  "apresentacao": [
+    "O Terrarium nasce de um novo olhar sobre a vida urbana, unindo arquitetura contemporânea, funcionalidade e localização estratégica.",
+    "Situado no bairro Anita Garibaldi, em Joinville, o empreendimento oferece studios e apartamentos de um dormitório, com plantas inteligentes, ambientes versáteis e espaços pensados para valorizar cada metro quadrado.",
+    "Ideal para quem busca praticidade, independência e qualidade de vida, o Terrarium também representa uma oportunidade para investidores que buscam potencial de valorização e rentabilidade imobiliária."
+  ],
   "capa": {
     "src": "../../assets/empreendimentos/terrarium/fachada.jpg",
     "alt": "Fachada do Terrarium, edifício residencial de sete pavimentos com sacadas envidraçadas"
   },
   "galeria": [],
-  "mapa": null,
+  "mapa": "R. Oscar Schwartz, 143, Anita Garibaldi, Joinville - SC, 89203-320",
   "obra": null,
   "destaque": true
 }

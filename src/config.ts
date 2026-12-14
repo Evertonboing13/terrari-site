@@ -30,6 +30,7 @@ export const NUMEROS = {
 };
 
 export const FASES = {
+  'em-breve': 'Em breve',
   lancamento: 'Lançamento',
   'em-obras': 'Em obras',
   entregue: 'Entregue',

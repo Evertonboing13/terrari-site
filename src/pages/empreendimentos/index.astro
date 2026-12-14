@@ -8,6 +8,7 @@ const emps = await listarEmpreendimentos();
 const conta = (f: string) => emps.filter((e) => e.data.fase === f).length;
 const filtros = [
   { valor: 'todos', label: 'Todos', n: emps.length },
+  { valor: 'em-breve', label: 'Em breve', n: conta('em-breve') },
   { valor: 'lancamento', label: 'Lançamento', n: conta('lancamento') },
   { valor: 'em-obras', label: 'Em obras', n: conta('em-obras') },
   { valor: 'entregue', label: 'Entregues', n: conta('entregue') },

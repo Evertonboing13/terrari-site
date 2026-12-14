@@ -6,7 +6,7 @@
     "bairro": "Boa Vista",
     "cidade": "Joinville",
     "uf": "SC",
-    "endereco": null,
+    "endereco": "Servidão Ludovico Sell, 33 - Boa Vista, Joinville - SC",
     "referencias": []
   },
   "ficha": {
@@ -14,10 +14,14 @@
     "tipologia": "2 dormitórios",
     "unidades": "4 sobrados",
     "entrega": "Dez/2027",
-    "registro": null
+    "registro": "R.6-201.822"
   },
-  "conceito": null,
-  "apresentacao": [],
+  "conceito": "Um novo jeito de morar, com conforto, privacidade e exclusividade.",
+  "apresentacao": [
+    "Localizado no bairro Boa Vista, em Joinville, o Residencial Artemis reúne arquitetura contemporânea, conforto e funcionalidade em um empreendimento exclusivo de apenas quatro sobrados.",
+    "Com dois dormitórios, lavabo, banheiro social e duas vagas de garagem, suas residências foram projetadas para proporcionar praticidade e bem-estar no dia a dia.",
+    "Uma escolha ideal para quem busca conquistar seu próprio lar, com privacidade, qualidade construtiva e uma localização que valoriza a vida em família."
+  ],
   "capa": {
     "src": "../../assets/empreendimentos/residencial-artemis/fachada.jpg",
     "alt": "Fachada do Residencial Artemis, sobrados geminados com portões e revestimento amadeirado"
@@ -35,6 +39,6 @@
       "alt": "Planta do sobrado: térreo com sala, cozinha e lavabo; pavimento superior com dois dormitórios e banheiro"
     }
   ],
-  "mapa": null,
+  "mapa": "Servidão Ludovico Sell, 33, Boa Vista, Joinville - SC",
   "obra": 20
 }
