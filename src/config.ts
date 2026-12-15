@@ -15,7 +15,7 @@ export const SITE = {
 };
 
 /** Link da área do corretor. Usado no header, home, listagem, página do empreendimento e footer. */
-export const TABELA_PRO_URL: string | null = null;
+export const TABELA_PRO_URL: string | null = 'https://tabelapro.com.br/i/terrari-empreendimentos';
 
 export const CONTATO = {
   whatsapp: '5547999640020' as string | null, // só dígitos com DDI
