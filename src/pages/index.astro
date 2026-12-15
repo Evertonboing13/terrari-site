@@ -37,7 +37,7 @@ const pilares = [
         <div class="hero-img">
           {emps.map((e, i) => (
             <a href={urlEmp(e)} class:list={['slide', { ativo: i === 0 }]} aria-hidden={i !== 0 ? 'true' : undefined} tabindex={i !== 0 ? -1 : undefined}>
-              <Capa src={e.data.capa.src} alt={e.data.capa.alt} widths={[640, 960, 1280]} sizes="(max-width: 1000px) 100vw, 600px" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} />
+              <Capa src={e.data.capa.src} alt={e.data.capa.alt} preencher widths={[640, 960, 1280]} sizes="(max-width: 1000px) 100vw, 600px" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} />
             </a>
           ))}
         </div>

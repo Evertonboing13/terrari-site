@@ -4,14 +4,14 @@ import socio1 from '../assets/equipe/socio-1.jpg';
 import socio2 from '../assets/equipe/socio-2.jpg';
 
 const socios = [
-  { src: socio2, nome: 'Felipe Vendrametto', cargo: 'Sócio · Diretor Executivo' },
-  { src: socio1, nome: 'Otávio de Souza', cargo: 'Sócio · Diretor de Operações' },
+  { src: socio2, nome: 'Felipe Vendrametto', cargo: 'Sócio · Gestão' },
+  { src: socio1, nome: 'Otávio de Souza', cargo: 'Sócio · Obras' },
 ];
 ---
 <div class="socios">
   {socios.map((s) => (
     <figure class="socio">
-      <Image src={s.src} alt={`${s.nome}, ${s.cargo.replace(' · ', ' e ').toLowerCase()} da Terrari Empreendimentos`} widths={[320, 480, 640]} sizes="(max-width: 640px) 50vw, 300px" class="socio-foto" />
+      <Image src={s.src} alt={`${s.nome}, ${s.cargo.replace(' · ', ' de ').toLowerCase()} da Terrari Empreendimentos`} widths={[320, 480, 640]} sizes="(max-width: 640px) 50vw, 300px" class="socio-foto" />
       <figcaption>
         <strong>{s.nome}</strong>
         <span>{s.cargo}</span>
